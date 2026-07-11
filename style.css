@@ -1,0 +1,673 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Georgia", serif;
+}
+
+
+body{
+
+    background:
+    linear-gradient(
+        135deg,
+        #211610,
+        #3b261c,
+        #4b3225
+    );
+
+    color:#f2dfc7;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+
+
+/* =========================
+   SECTION
+========================= */
+
+
+.section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    transition:1s;
+
+}
+
+
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+.active{
+
+    display:flex;
+
+    animation:fade 1.5s ease;
+
+}
+
+
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* =========================
+   CARD
+========================= */
+
+
+.card{
+
+
+    width:90%;
+
+    max-width:700px;
+
+
+    background:
+
+    rgba(80,55,40,0.55);
+
+
+
+    backdrop-filter:blur(15px);
+
+
+
+    border:
+
+    1px solid rgba(255,220,180,.2);
+
+
+
+    border-radius:25px;
+
+
+
+    padding:50px 35px;
+
+
+
+    text-align:center;
+
+
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.4);
+
+
+}
+
+
+
+
+
+
+/* =========================
+   OPENING
+========================= */
+
+
+.opening{
+
+
+    background:
+
+
+    linear-gradient(
+
+        rgba(30,18,10,.55),
+
+        rgba(30,18,10,.55)
+
+    ),
+
+
+    url("foto1.jpg");
+
+
+
+    background-size:cover;
+
+
+
+    background-position:center;
+
+
+}
+
+
+
+.opening h1{
+
+
+    font-size:65px;
+
+
+    letter-spacing:5px;
+
+
+    color:#f5d7b3;
+
+
+
+    animation:shine 3s infinite;
+
+
+}
+
+
+
+.opening p{
+
+
+    margin-top:20px;
+
+
+    font-size:22px;
+
+
+    color:#e9c9a5;
+
+
+}
+
+
+
+
+@keyframes shine{
+
+
+    0%{
+
+        text-shadow:
+
+        0 0 5px #fff;
+
+    }
+
+
+    50%{
+
+        text-shadow:
+
+        0 0 25px #d9a066;
+
+    }
+
+
+    100%{
+
+        text-shadow:
+
+        0 0 5px #fff;
+
+    }
+
+}
+
+
+
+
+
+
+/* =========================
+   TITLE
+========================= */
+
+
+h2{
+
+
+    color:#d9aa7a;
+
+
+    font-size:35px;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+p{
+
+
+    font-size:18px;
+
+
+    line-height:2;
+
+
+    color:#f1dcc2;
+
+
+}
+
+
+
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+
+button{
+
+
+    margin-top:35px;
+
+
+    padding:14px 45px;
+
+
+    border:none;
+
+
+    border-radius:50px;
+
+
+
+    background:#b07b52;
+
+
+
+    color:white;
+
+
+
+    font-size:17px;
+
+
+
+    cursor:pointer;
+
+
+
+    transition:.4s;
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:scale(1.08);
+
+
+    background:#d09a6a;
+
+
+}
+
+
+
+
+
+/* =========================
+   SLIDER
+========================= */
+
+
+.slider{
+
+
+    position:relative;
+
+
+
+    width:330px;
+
+
+
+    height:430px;
+
+
+
+    margin:30px auto;
+
+
+
+}
+
+
+
+.slider img{
+
+
+    width:100%;
+
+
+
+    height:100%;
+
+
+
+    object-fit:cover;
+
+
+
+    border-radius:25px;
+
+
+
+    box-shadow:
+
+
+    0 15px 40px rgba(0,0,0,.5);
+
+
+
+    animation:photoZoom 5s infinite;
+
+
+
+    transition:.8s;
+
+
+}
+
+
+
+@keyframes photoZoom{
+
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+
+/* PANAH FOTO */
+
+
+.arrow{
+
+
+    position:absolute;
+
+
+
+    top:50%;
+
+
+
+    transform:translateY(-50%);
+
+
+
+    width:45px;
+
+
+
+    height:45px;
+
+
+
+    padding:0;
+
+
+
+    margin:0;
+
+
+
+    border-radius:50%;
+
+
+
+    background:
+
+    rgba(255,255,255,.2);
+
+
+
+    backdrop-filter:blur(5px);
+
+
+}
+
+
+
+.left{
+
+
+    left:-60px;
+
+
+}
+
+
+
+.right{
+
+
+    right:-60px;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   FOTO TERAKHIR
+========================= */
+
+
+.last-photo{
+
+
+    width:300px;
+
+
+
+    height:400px;
+
+
+
+    object-fit:cover;
+
+
+
+    border-radius:25px;
+
+
+
+    box-shadow:
+
+
+    0 0 40px rgba(210,150,90,.5);
+
+
+
+    margin:25px;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   BUNGA
+========================= */
+
+
+.rose{
+
+
+    position:fixed;
+
+
+
+    top:-50px;
+
+
+
+    font-size:35px;
+
+
+
+    animation:fall 5s linear;
+
+
+
+    z-index:999;
+
+
+}
+
+
+
+@keyframes fall{
+
+
+    from{
+
+        transform:
+
+        translateY(-50px)
+
+        rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:
+
+        translateY(110vh)
+
+        rotate(360deg);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+   HP
+========================= */
+
+
+@media(max-width:600px){
+
+
+    .opening h1{
+
+        font-size:42px;
+
+    }
+
+
+    .slider{
+
+        width:250px;
+
+        height:350px;
+
+    }
+
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+
+    .card{
+
+        padding:35px 20px;
+
+    }
+
+}
